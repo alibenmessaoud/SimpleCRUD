@@ -116,7 +116,7 @@
         <javaee-web-api-version>6.0</javaee-web-api-version>
         <ejb-api-version>3.0</ejb-api-version>
         <javax-faces-api-version>2.1</javax-faces-api-version>
-        <omnifaces-version>1.4.1</omnifaces-version>
+        <omnifaces-version>1.14.2</omnifaces-version>
         <primefaces-version>3.4.2</primefaces-version>        
         <primefaces-themes-artifact>afterwork</primefaces-themes-artifact>
         <primefaces-themes-version>1.0.8</primefaces-themes-version>
